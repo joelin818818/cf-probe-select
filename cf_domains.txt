@@ -1,5 +1,5 @@
 # CF 探测优选结果（每行一个纯域名，由 GitHub Actions 自动累积，脚本自动更新请勿手动编辑）
-# 更新时间：北京时间 2026-12-12 08:01:07 / 世界时间(UTC) 2026-12-12 00:01:07
+# 更新时间：北京时间 2026-12-13 06:44:12 / 世界时间(UTC) 2026-12-12 22:44:12
 analytics.ahrefs.com
 api.gitbook.com
 api.jquery.com
@@ -7,22 +7,19 @@ assets.calendly.com
 assets.jimstatic.com
 assets.website-files.com
 billionverify.com
-businesscloud.ca
-buzzword.org.uk
-capacitorjs.com
+cal.com
 cdn-api-weglot.com
 cdn-cookieyes.com
 cdn-ilaofjj.nitrocdn.com
 cdn.calendlycms.com
 cdn.cookielaw.org
-cdn.mycourse.app
 cdn.platform.openai.com
 cdn.transcend.io
 cdn.vaadin.com
 cdn.weglot.com
 cdnb-staging.nolt.in
 clerk.unavatar.io
-client.crisp.chat
+cocoapods.org
 codecanyon.net
 comport.com
 compunet.biz
@@ -52,10 +49,10 @@ folia-files.macupdate.com
 fontawesome.com
 fqjltiegiezfetthbags.supabase.co
 geoip-js.com
+ghbtns.com
 globalping.io
 gsx.co.jp
 gtmetrix.com
-headlessui.com
 help.glassdoor.com
 img.clerk.com
 img.fortawesome.com
@@ -66,6 +63,7 @@ js.hcaptcha.com
 js.hs-analytics.net
 js.hs-banner.com
 js.jam.dev
+js.qualified.com
 jsr.io
 jukebox.pathfactory.com
 konstaui.com
@@ -78,11 +76,13 @@ lp.constantcontactpages.com
 manoimmo.be
 mcp.wpvibe.ai
 mercuryit.co.nz
+microillustrations.com
 mintcdn.com
 mwtg.com.au
 nce.de
 nistdigitalarchives.contentdm.oclc.org
 nitropack.io
+nodeflair.com
 openaifoundation.org
 opencollective.com
 opensource.org
@@ -92,16 +92,16 @@ osteele.com
 panel.op-net.com
 par3it.com
 perlod.com
-play.tailwindcss.com
+pubhtml5.com
+pulsar.audio
 quilljs.com
 rankmath.com
-remio.net
+reactsummit.com
 sanctuarywealth.com
 sek.io
 sendlayer.com
 seoigaming.com
 serpapi.com
-shockhosting.com
 skynetau.com.au
 slab.com
 slabstatic.com
@@ -109,11 +109,10 @@ smashballoon.com
 sst.wp-rocket.me
 starlette.dev
 static.addtoany.com
-static.matterport.com
 stenciljs.com
-subtotal.com
 succeedscene.com
 t.rightmessage.com
+techcrunch.com
 testing-library.com
 themeforest.net
 theresanaiforthat.com
@@ -122,6 +121,7 @@ timkadlec.com
 trackcmp.net
 transcend-cdn.com
 tremhost.com
+trungvose.com
 trupoint.com
 trust.okta.com
 uiinitiative.com
@@ -151,10 +151,9 @@ www.getapp.com
 www.getapp.com.au
 www.glassdoor.co.in
 www.hubspot.de
-www.hubspot.fr
-www.hubspot.jp
 www.ice.com
 www.indeed.com
+www.indiehackers.com
 www.iplocate.io
 www.jwt.io
 www.kaemi.website
@@ -176,6 +175,7 @@ www.retailmenot.com
 www.saashub.com
 www.samltool.io
 www.seedprod.com
+www.sjgroup.com
 www.skillshare.com
 www.softwareadvice.com
 www.syntrapxl.be
